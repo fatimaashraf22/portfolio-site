@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Portfolio</title>
+<meta name="description" content="Social media design and social media video.">
+<link rel="icon" href="assets/px/heart.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <canvas aria-hidden="true"></canvas>
+  <h1>Social<br>Media<br>Portfolio</h1>
+  <nav class="desktop" aria-label="Sections"></nav>
+</header>
+
+<main>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <figure class="polaroid"><i class="tape"></i><img src="assets/me.webp" alt="Portrait of Fatima" width="640" height="970"></figure>
+      <div>
+        <p class="hand">hi, I'm Fatima!</p>
+        <p class="lede">I design social media posts and edit social media video, so a brand's feed looks like one brand.</p>
+        <dl>
+          <dt><img src="assets/px/pencil.png" alt="">Social media design</dt>
+          <dd>Instagram grids, single posts, carousels and infographics.</dd>
+          <dt><img src="assets/px/laptop.png" alt="">Social media video</dt>
+          <dd>Reels, product intros and captioned talking-head edits.</dd>
+          <dt><img src="assets/px/window.png" alt="">Tools</dt>
+          <dd>Figma, Canva, and CapCut.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <div id="projects"></div>
+
+  <section class="video" id="video">
+    <div class="wrap">
+      <h2>Social media video</h2>
+      <p class="lede">Tap any video to play it.</p>
+      <section class="video-group" aria-labelledby="ai-videos-heading">
+        <h3 id="ai-videos-heading">AI-Generated Videos</h3>
+        <div class="reels" id="ai-videos"></div>
+      </section>
+      <section class="video-group" aria-labelledby="manual-reels-heading">
+        <h3 id="manual-reels-heading">Manually Edited Reels</h3>
+        <div class="reels" id="manual-reels"></div>
+      </section>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Want a feed like these?</h2>
+    <p class="lede">Reach out at</p>
+    <div class="contact-links">
+      <a href="mailto:fatimaashraf22@gmail.com"><img src="assets/px/envelope.png" alt="">fatimaashraf22@gmail.com</a>
+      <a href="https://www.linkedin.com/in/fatimaashraf22/">LinkedIn · @fatimaashraf22</a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="win viewer" aria-label="Post viewer"></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
