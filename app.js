@@ -125,7 +125,7 @@ matchMedia('(max-width: 859px)').addEventListener('change', layoutVideoGroups);
 /* desktop icons */
 document.querySelector('.desktop').append(...[['about', 'about me', 'heart'],
   ...projects.map((p, i) => [p.slug, p.name, i % 2 ? 'folder' : 'folder-pink']),
-  ['video', 'video', 'laptop'], ['contact', 'contact', 'envelope']]
+  ['video', 'video', 'laptop']]
   .map(([id, label, icon]) => el('a', { href: '#' + id }, el('img', { src: `assets/px/${icon}.png`, alt: '' }), el('span', {}, label))));
 
 /* painted cells */
